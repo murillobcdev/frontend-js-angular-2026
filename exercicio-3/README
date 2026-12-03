@@ -1,0 +1,16 @@
+# Exercício 3 — Painel de Tarefas Interativo (JavaScript)
+
+## Objetivo
+Completar a lógica em JavaScript puro de um painel de tarefas que já possui cadastro via formulário/input, 3 tarefas iniciais (`TAREFA 1`, `TAREFA 2` e `TAREFA 3`).
+
+## O que deve ser feito
+Abra o `index.html` no navegador e implemente os trechos marcados com `TODO` em `exercicio-3/app.js`:
+
+1. **Abas de filtro (`pendentes` e `concluídas`)**
+   * Faça os botões de filtro alternarem entre `todas`, `pendentes` e `concluídas`, destacando visualmente o botão ativo (tag botao ativo do css) e atualizando a lista exibida.
+2. **Ordenação (`sort`)**
+   * Implemente as lógicas de ordenação (por título e por prioridade) em `obterTarefasProcessadas()`, sem mutar o array original `tarefas`.
+3. **Exclusão de item**
+   * Implemente `removerTarefa(id)` para excluir a tarefa correspondente da lista, atualizar a tela.
+4. **armazenamento**
+   * Persistência dos dados ao fechar e abrir a tela (tarefas e seus status).

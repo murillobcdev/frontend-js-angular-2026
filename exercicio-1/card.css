@@ -1,0 +1,71 @@
+/* --- Estilos Gerais da Página (Não mexer) --- */
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container-geral {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.container-referencia {
+    max-width: 450px;
+    text-align: center;
+    color: #666;
+}
+
+.img-referencia {
+    max-width: 30%;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-top: 10px;
+}
+
+/* --- Área do Desafio (Onde o candidato deve intervir) --- */
+
+.card-para-corrigir {
+    background-color: white;
+    width: 350px; /* Tamanho mais próximo da referência */
+    padding: 25px;
+    border: none; /* Sem borda grossa preta */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Sombra suave */
+    text-align: center;
+}
+.card-para-corrigir h2 {
+    font-family: 'Comic Sans MS', 'Comic Sans', cursive; /* Fonte correta */
+    color: #333;
+    font-size: 28px;
+    font-weight: bold; /* Negrito */
+    margin-bottom: 15px;
+}
+
+.card-para-corrigir p {
+    font-family: sans-serif; /* Fonte correta */
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.card-para-corrigir button {
+    background-color: #007bff; /* Azul padrão web */
+    color: white;
+    border: 1px solid #0056b3; /* Borda sutil mais escura */
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%; /* Largura automática, não 100% */
+    font-size: 14px;
+    transition: background-color 0.2s; /* Pequena transição no hover */
+}
+
+.card-para-corrigir button:hover {
+    background-color: #0056b3; /* Escurece levemente no hover */
+}

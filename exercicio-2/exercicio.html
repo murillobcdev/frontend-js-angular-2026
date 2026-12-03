@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercício 2 — CSS Grid, Alinhamento e Coluna Invertida</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container-geral">
+    <!-- Coluna da Esquerda: Print de Referência -->
+    <aside class="container-referencia">
+      <h2>Design de Referência</h2>
+      <p>Use o print abaixo como guia para configurar os três blocos de botões ao lado.</p>
+      <img
+        src="referencia-grid.png"
+        alt="Referência mostrando grid horizontal alinhado no topo, grid 3x2 e coluna invertida de 6 a 1"
+        class="img-referencia"
+      />
+    </aside>
+
+    <!-- Coluna da Direita: Área onde o candidato vai mexer -->
+    <main class="container-desafio">
+      <h2>Sua Área de Trabalho</h2>
+      <p>Edite o arquivo da maneira que preferir para deixar o layout igual o exemplo</p>
+
+      <!-- TODO: 1. Grid horizontal com espaçamento e alinhado no topo (start) -->
+      <h3>1. Horizontal (topo / start + espaçamento)</h3>
+      <div class="grid-horizontal-topo">
+        <button type="button" class="btn">1</button>
+        <button type="button" class="btn btn-alto">2</button>
+        <button type="button" class="btn btn-baixo">3</button>
+        <button type="button" class="btn">4</button>
+        <button type="button" class="btn btn-alto">5</button>
+        <button type="button" class="btn btn-baixo">6</button>
+      </div>
+
+      <!-- TODO: 2. Grid 3x2 com espaçamento e alinhamento centralizado (center) -->
+      <h3>2. Grid 3x2 (espaçamento + alinhamento)</h3>
+      <div class="grid-3x2">
+        <button type="button" class="btn">1</button>
+        <button type="button" class="btn btn-alto">2</button>
+        <button type="button" class="btn btn-baixo">3</button>
+        <button type="button" class="btn btn-texto-grande">4</button>
+        <button type="button" class="btn btn-baixo">5</button>
+        <button type="button" class="btn btn-alto">6</button>
+      </div>
+
+      <!-- TODO: 3. Em coluna com espaçamento e ordem invertida de 6 a 1 -->
+      <h3>3. Coluna invertida (6 a 1)</h3>
+      <div class="coluna-invertida">
+        <button type="button" class="btn btn-1">1</button>
+        <button type="button" class="btn btn-2">2</button>
+        <button type="button" class="btn btn-3">3</button>
+        <button type="button" class="btn btn-4">4</button>
+        <button type="button" class="btn btn-5">5</button>
+        <button type="button" class="btn btn-6">6</button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercício 3 — JavaScript e Manipulação de Estado</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Exercício 3 — Painel de Tarefas</h1>
+    <p>Complete a lógica em <code>app.js</code> para adicionar, filtrar, ordenar, concluir e remover tarefas.</p>
+
+    <!-- Formulário de cadastro -->
+    <form id="form-tarefa" class="form-tarefa">
+      <input
+        id="input-titulo"
+        type="text"
+        placeholder="Título da tarefa..."
+        aria-label="Título da tarefa"
+      />
+
+      <select id="select-prioridade" aria-label="Prioridade">
+        <option value="baixa">Baixa</option>
+        <option value="media" selected>Média</option>
+        <option value="alta">Alta</option>
+      </select>
+
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <p id="mensagem" class="mensagem" aria-live="polite"></p>
+
+    <!-- Controles de filtro e ordenação -->
+    <div class="controles">
+      <div class="filtros">
+        <button type="button" data-filtro="todas" class="btn-filtro ativo">Todas</button>
+        <button type="button" data-filtro="pendentes" class="btn-filtro">Pendentes</button>
+        <button type="button" data-filtro="concluidas" class="btn-filtro">Concluídas</button>
+      </div>
+
+      <!-- TODO: conectar esse seletor à ordenação (sort) das tarefas -->
+      <div class="ordenacao">
+        <label for="select-ordem">Ordenar por:</label>
+        <select id="select-ordem">
+          <option value="padrao">Ordem de criação</option>
+          <option value="titulo">Título (A–Z)</option>
+          <option value="prioridade">Prioridade (Alta → Baixa)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Resumo -->
+    <div id="resumo" class="resumo">Total: 0 | Concluídas: 0</div>
+
+    <!-- Lista renderizada via JS -->
+    <ul id="lista-tarefas" class="lista-tarefas"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

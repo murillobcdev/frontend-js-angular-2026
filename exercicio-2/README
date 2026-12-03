@@ -1,0 +1,14 @@
+# Exercício 2 — CSS Grid, Alinhamento e Coluna Invertida
+
+## Objetivo
+Praticar **CSS Grid**, espaçamento, alinhamento de itens e inversão de ordem utilizando **6 botões** numerados de `1` a `6` e o print de referência (`referencia-grid.png`).
+
+## O que deve ser feito
+Abra o `exercicio.html` no navegador para acompanhar a referência ao lado e edite o `exercicio-2/styles.css` seguindo os `TODO`s:
+
+1. **Grid horizontal com espaçamento e alinhamento no topo**
+   * Configure para exibir os 6 botões em uma linha horizontal , aplique espaçamento entre eles e alinhe os itens ao topo .
+2. **Grid 3x2 com espaçamento e alinhamento**
+   * Configure `.grid-3x2` para organizar os botões em 3 colunas e 2 linhas (3 em cima e 3 embaixo), com espaçamento e alinhamento definido.
+3. **Coluna invertida de `6` a `1`**
+   * Configure para dispor os botões em uma única coluna com `espaçamento` e inverta a ordem visual para que fiquem de **`6` (em cima) até `1` (embaixo)**.

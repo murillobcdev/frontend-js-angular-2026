@@ -1,0 +1,11 @@
+# Exercício 1 — Correção de Layout com Referência Visual (CSS)
+
+## Objetivo
+Ajustar o layout de um card com base em uma imagem de referência, corrigindo estilos e posicionamento sem perder a estrutura da página.
+
+## O que deve ser feito
+* Abra o `index.html` no navegador e compare o resultado atual com a imagem de referência ao lado.
+* Edite o arquivo `styles.css` seguindo os comentários `TODO` para corrigir:
+  * Espaçamentos
+  * Alinhamentos e disposição dos elementos
+  * Aparência visual geral (bordas, tipografia e proporções)

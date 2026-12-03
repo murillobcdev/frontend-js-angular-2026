@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+}
+
+/* --- Estrutura da Página (Não mexer) --- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3e8ff;
+  color: #1f2937;
+  margin: 0;
+  padding: 24px;
+}
+
+.container-geral {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.container-referencia {
+  flex: 1 1 480px;
+  max-width: 560px;
+}
+
+.container-referencia h2,
+.container-desafio h2 {
+  font-size: 20px;
+  color: #3b0764;
+  margin: 0 0 6px;
+}
+
+.container-referencia p,
+.container-desafio p {
+  font-size: 14px;
+  color: #581c87;
+  margin: 0 0 14px;
+}
+
+.img-referencia {
+  width: 100%;
+  border: 2px solid #d8b4fe;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.container-desafio {
+  flex: 1 1 480px;
+  background-color: #faf5ff;
+  border: 2px solid #d8b4fe;
+  border-radius: 14px;
+  padding: 20px 24px;
+}
+
+.container-desafio h3 {
+  font-size: 14px;
+  color: #4c1d95;
+  margin: 18px 0 8px;
+}
+
+/* --- Botões prontos (Não precisa alterar) --- */
+.btn {
+  min-width: 48px;
+  min-height: 48px;
+  padding: 6px 10px;
+  border: 2px solid #1f2937;
+  border-radius: 7px;
+  background-color: #f59e0b;
+  color: #111827;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-alto {
+  min-height: 70px;
+}
+
+.btn-baixo {
+  min-height: 36px;
+  font-size: 11px;
+}
+
+.btn-texto-grande {
+  font-size: 18px;
+}
+
+/* --- Área do Desafio (Onde o candidato vai mexer) --- */
+
+/* TODO: 1. Transformar em grid horizontal de 6 colunas, com gap e alinhamento no topo (start) */
+.grid-horizontal-topo {
+  padding: 10px;
+  background-color: #7e22ce;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+/* TODO: 2. Transformar em grid 3x2 (3 colunas), com gap e alinhamento centralizado (center) */
+.grid-3x2 {
+  padding: 10px;
+  background-color: #7e22ce;
+  border-radius: 10px;
+  display: grid;
+  align-items: center;
+  gap: 0.5rem;
+
+  /* solucao 3 colunas */
+  max-width: 50%;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* TODO: 3. Transformar em grid de 1 coluna com gap e inverter a ordem dos botões de 6 a 1 */
+.coluna-invertida {
+  padding: 10px;
+  background-color: #7e22ce;
+  border-radius: 10px;
+
+  /* solucao */
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  max-width: max-content;
+}
